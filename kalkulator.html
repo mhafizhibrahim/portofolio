@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Hafizh Ibrahim | Kalkulator Nilai</title>
+    <link rel="icon" href="img/Hapis.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/kalkulator.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="container navbar">
+        <h1>Muhammad Hafizh Ibrahim</h1>
+        <nav>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="proyek.html">Proyek</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+            <li><a href="kalkulator.html">Kalkulator</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section class="kartu">
+          <h2>Kalkulator Nilai</h2>
+          <p>Masukkan nilai tugas, UTS, dan UAS, lalu tekan tombol Hitung.</p>
+          <p>
+            <label for="tugas">Nilai tugas</label><br />
+            <input
+              type="number"
+              id="tugas"
+              name="tugas"
+              min="0"
+              max="100"
+              placeholder="Contoh: 85"
+            />
+          </p>
+          <p>
+            <label for="uts">Nilai UTS</label><br />
+            <input
+              type="number"
+              id="uts"
+              name="uts"
+              min="0"
+              max="100"
+              placeholder="Contoh: 78"
+            />
+          </p>
+          <p>
+            <label for="uas">Nilai UAS</label><br />
+            <input
+              type="number"
+              id="uas"
+              name="uas"
+              min="0"
+              max="100"
+              placeholder="Contoh: 89"
+            />
+          </p>
+          <p>
+            <button type="button" id="hitung">Hitung</button>
+          </p>
+          <p id="hasil"></p>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        Kontak:
+        <a href="mailto:ibrahimhafiz840@gmail.com">ibrahimhafiz840@gmail.com</a>
+        |
+        <a href="https://github.com/mhafizhibrahim" target="_blank">Github</a> |
+        <a href="https://www.youtube.com/@Huezaa" target="_blank">Youtube</a> |
+        <a href="https://www.instagram.com/hpissnc_/" target="_blank"
+          >Instagram</a
+        >
+      </p>
+      <p>&copy; 2026 Muhammad Hafizh Ibrahim. Dibuat di Kelas Industri UBIG.</p>
+    </footer>
+  </body>
+</html>
